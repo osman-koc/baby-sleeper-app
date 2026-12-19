@@ -1,8 +1,8 @@
 {
     "app_name": "Baby Sleeper",
     "app_developer": "Osman Koç",
-    "app_website": "www.osmkoc.com",
-    "app_email": "info@osmkoc.com",
+    "app_website": "osmankoc.dev",
+    "app_email": "info@osmankoc.dev",
     "home": "Home",
     "about": "About",
     "about_app_title": "About App",
@@ -31,6 +31,6 @@
     "audio_justmusic": "Just Music",
     "audio_smilebaby": "Smile Baby (TR)",
     "audio_leighamarina": "Lullaby by Leigha Marina",
-    "copyright": "© 2022 Osman KOÇ \n osmkoc.com",
+    "copyright": "© 2022 Osman KOÇ \n osmankoc.dev",
     "welcome": "Welcome"
 }

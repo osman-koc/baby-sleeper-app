@@ -88,7 +88,7 @@ class _SideMenuState extends State<SideMenu> {
               showDialog(
                 context: context,
                 builder: (BuildContext context) {
-                  return const MyAppsPopup(jsonUrl: "https://osmkoc.com/data/myapps.json");
+                  return const MyAppsPopup(jsonUrl: "https://osmankoc.dev/data/myapps.json");
                 },
               );
             },
